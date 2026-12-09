@@ -10,7 +10,7 @@ SEARUN is a ship-driving game for iPhone: pick a real ship, take the conn and se
 
 ## Support
 
-Questions, problems or ideas: **CONTACT_EMAIL**
+Questions, problems or ideas: **asterodos1@gmail.com**
 
 - **Purchases:** if Remove Ads disappears after reinstalling, open the shop (the **+** beside your shells) and tap **Restore Purchases**.
 - **Privacy choices:** in the same shop, tap **Privacy choices**.
