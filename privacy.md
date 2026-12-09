@@ -48,4 +48,4 @@ If this policy changes, the new version will be posted on this page with a new e
 
 ## Contact
 
-Questions or requests: **CONTACT_EMAIL**
+Questions or requests: **asterodos1@gmail.com**
